@@ -31,7 +31,9 @@ public class EmployeeController {
         this.subscriptionService = subscriptionService;
     }
 
-
+//    Why do we use Authentication instead of passing email as a request parameter?
+//    Because the authenticated identity comes from the validated security context, not from user-provided input.
+//    Otherwise, someone could submit another person's email and attempt to access their account's resources.
     @GetMapping
     public List<EmployeeResponse> search(
             @RequestParam String company,  Authentication authentication) {

@@ -23,6 +23,15 @@ public class SecurityConfig {
         return new BCryptPasswordEncoder();
     }
 
+
+//    It decides:
+//            - Who can access an API.
+//            - Which APIs are public and which require authentication.
+//            - Whether the user is authenticated.
+//            - Whether the user has the required role or authority.
+//            - Which security filters should execute for each request.
+//            - How authentication and authorization should be handled
+
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
 
@@ -41,9 +50,13 @@ public class SecurityConfig {
                         jwtAuthenticationFilter,
                         UsernamePasswordAuthenticationFilter.class
                 );
-
-
-
+//
+// why jwtAuthenticationFilter above UsernamePasswordAuthenticationFilter.class\
+//  - User submits username and password.
+//  - Spring Security processes the credentials.
+//  - If valid, authentication is established.
+//  But in JWT-based authentication, we generally don't send username and password with every request. Instead,
+//  we send a JWT token.
         return http.build();
     }
 }

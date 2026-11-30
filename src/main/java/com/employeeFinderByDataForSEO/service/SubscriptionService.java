@@ -42,8 +42,7 @@ public class SubscriptionService {
             // Existing subscription has expired
             subscription.setPlan(Subscription.Plan.STANDARD);
             subscription.setStatus(
-                    Subscription.SubscriptionStatus.ACTIVE
-            );
+                    Subscription.SubscriptionStatus.ACTIVE);
             subscription.setStartDate(now);
             subscription.setEndDate(now.plusMonths(1));
 

@@ -23,8 +23,6 @@ public class QuotaService {
     private final AccountUsageRepository accountUsageRepository;
     private final AccountRepository accountRepository;
 
-
-
     public QuotaService(AccountUsageRepository accountUsageRepository, AccountRepository accountRepository) {
         this.accountUsageRepository = accountUsageRepository;
         this.accountRepository = accountRepository;

@@ -100,9 +100,7 @@ public class DataForSeoResponse {
         private String title;
         private String description;
         private String url;
-		public String getType() {
-			return type;
-		}
+		public String getType() {return type;}
 		public void setType(String type) {
 			this.type = type;
 		}
