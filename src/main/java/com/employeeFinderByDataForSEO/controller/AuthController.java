@@ -34,9 +34,9 @@ public class AuthController {
 
         ResponseCookie cookie = ResponseCookie.from("JWT", token)
                 .httpOnly(true)
-                .secure(false) // true when using HTTPS in production
+                .secure(true) // true when using HTTPS in production
                 .path("/")
-                .maxAge(Duration.ofHours(1))
+                .maxAge(Duration.ofHours(24))
                 .sameSite("Lax")
                 .build();
 
@@ -49,7 +49,7 @@ public class AuthController {
 
         ResponseCookie cookie = ResponseCookie.from("JWT", "")
                 .httpOnly(true)
-                .secure(false) // change to true when using HTTPS
+                .secure(true) // change to true when using HTTPS
                 .path("/")
                 .maxAge(0)
                 .sameSite("Lax")
