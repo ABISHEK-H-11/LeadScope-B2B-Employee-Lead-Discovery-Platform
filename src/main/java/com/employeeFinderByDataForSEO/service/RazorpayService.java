@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 
 @Service
 public class RazorpayService {
-    private static final int STANDARD_PLAN_AMOUNT = 60000;
+    private static final int STANDARD_PLAN_AMOUNT = 7500000;
 
     private final RazorpayClient razorpayClient;
     private final RazorpayConfig razorpayConfig;

@@ -38,6 +38,7 @@ public class EmployeeController {
     public List<EmployeeResponse> search(
             @RequestParam String company,  Authentication authentication) {
             String email = authentication.getName();
+            
 
         Account account = accountRepository.findByEmail(email)
                 .orElseThrow(() ->
